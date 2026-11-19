@@ -63,9 +63,11 @@
             if (!regexEmail.test(input.value)) {
                 document.querySelector("#iWarn").style.color = "#b20c0c"
                 document.querySelector("#iWarn").innerText = "Email invalido, tente denovo!"
+                return;
             } else{
                 document.querySelector("#iWarn").style.color = "green"
                 document.querySelector("#iWarn").innerText = "Email validao, bem feito!"
+                return;
             }
         })
     </script>
