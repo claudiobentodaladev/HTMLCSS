@@ -1,0 +1,139 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root{
+    --backColor: #212121;
+    --mainColor: #3b58c1;
+    --surface: #cfcece;
+}
+
+body{
+    height: 100vh;
+    background-image: url("image/background.jpeg");
+    background-position: center center;
+}
+
+a{
+    color: var(--mainColor);
+    text-decoration: none;
+}
+
+header{
+    &{
+        height: 8%;
+    }
+    & > img{
+        margin: 30px;
+        width: 130px;
+    }
+}
+
+main{
+    &{
+        height: 91%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+    }
+    
+    #main{
+        &{
+            width: 800px;
+            height: 400px;
+            padding: 25px;
+            border-radius: 20px;
+            background-color: var(--backColor);
+    
+            display: flex;
+            align-items: center;
+        }
+
+        & > section{
+            &#qrCOde{
+                &{
+                    width: 32%;
+                    display: flex;
+                    flex-direction: column;
+                    align-items: center;
+                    text-align: center;
+                }
+                & > img{
+                    margin: 25px 0;
+                }
+
+                & > div{
+                    & {
+                         color: white;
+                    }
+                    & > div{
+                        color: var(--surface);
+                        margin: 10px;
+                    }
+                }
+            }
+            &#form{
+                &{
+                    width: 68%;
+                }
+                & > form{
+                    & > div#intro{
+                        &{
+                            text-align: center;
+                            color: white;
+                        }
+                        & > h2{
+                            text-transform: capitalize;
+                        }
+                        & > p{
+                             color: var(--surface);
+                        }
+                    }
+                    & > div{
+                        &{
+                            margin: 20px 0;
+                        }
+                        & input,button{
+                            display: block;
+                            width: 80%;
+                            height: 40px;
+                            border: none;
+                            outline: #696969;
+                            margin: 5px 0;
+                            border-radius: 5px;
+                        }
+                        & button{
+                            color: white;
+                            font-weight: 600;
+                            font-size: 14px;
+                            background-color: var(--mainColor);
+                        }
+                        &#button{
+                            & span{
+                                color: var(--surface);
+                            } 
+                        }
+                        &.inputs{
+                            & > label{
+                                &{
+                                    display: block;
+                                    color: white;
+                                }
+                                & > .requiredInput{
+                                    color: #ff7289;
+                                }
+                            }
+                            & > input{
+                                background-color: #111111;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
